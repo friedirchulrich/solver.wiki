@@ -1,5 +1,5 @@
 ##  Beschreibung
-Bei der Subroutine _Solver_ handelt es sich um eine Subroutine, die der Übersichtlichkeit diesen soll. Zunächst werden hier Vorberechnung vorgenommen (Spannungstensor und Viskosität) und dann die einzelnen Gleichungen der Navierstokesgleichung aufgerufen. Zum Schluss werden die neu errechneten Zustandsgrößen (t+1) in die Variablen des alten Zeitschrittes übergeben. 
+Bei der Subroutine _Solver_ handelt es sich um eine [Subroutine](https://github.com/friedirchulrich/solver/wiki/Wikistandarts), die der Übersichtlichkeit diesen soll. Zunächst werden hier Vorberechnung vorgenommen (Spannungstensor und Viskosität) und dann die einzelnen Gleichungen der Navierstokesgleichung aufgerufen. Zum Schluss werden die neu errechneten Zustandsgrößen (t+1) in die Variablen des alten Zeitschrittes übergeben. 
 ## Aufbau
 * Subroutine _Sutherland_
 * Subroutine _Spannungstensor_
