@@ -7,4 +7,4 @@ Bei Solver handelt es sich um ein mit Co-Array Fortran programmierten Strömungs
 ***
 Die Standart des Wikis sind im folgenden Artikel definiert: [Wikistandarts](https://github.com/friedirchulrich/solver/wiki/Wikistandarts)
 ***
-Für den Beginn der Wiki Lektüre empfiehlt sich die Subroutine [main](https://github.com/friedirchulrich/solver/wiki/main)
+Für den Beginn der Wiki Lektüre empfiehlt sich die Subroutine [Main](https://github.com/friedirchulrich/solver/wiki/Hauptroutine-Main)
