@@ -4,3 +4,7 @@ Willkommen im Solver Wiki! In diesem Wiki findet man eine Übersicht über die e
 
 
 Bei Solver handelt es sich um ein mit Co-Array Fortran programmierten Strömungslöser. Es werden die kompressiblen Navier-Stokes-Gleichungen gelöst. 
+***
+Die Standart des Wikis sind im folgenden Artikel definiert: [Wikistandarts](https://github.com/friedirchulrich/solver/wiki/Wikistandarts)
+***
+Für den Beginn der Wiki Lektüre empfiehlt sich die Subroutine [main](https://github.com/friedirchulrich/solver/wiki/main)
